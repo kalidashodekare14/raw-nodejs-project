@@ -25,7 +25,7 @@ handler.userHandler = (requestPropertises, callback) => {
 };
 
 handler._user = {};
-// TODO: Authentication
+
 handler._user.post = (requestPropertises, callback) => {
     // data validation
     console.log(requestPropertises.body);

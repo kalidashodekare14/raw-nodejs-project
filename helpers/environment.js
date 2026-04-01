@@ -12,12 +12,14 @@ environment.staging = {
     port: 3000,
     envName: 'staging',
     secretKey: 'dsfd5f4df87ere5f4df5454df',
+    maxChecks: 5,
 };
 
 environment.production = {
     port: 5000,
     envName: 'production',
     secretKey: 'dsfd5f4df87ere5f4df5454df',
+    maxChecks: 5,
 };
 
 const currentEnvironment =
